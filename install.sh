@@ -24,3 +24,14 @@ done
 for s in "$root"/codex/skills/*/; do
   ln -sfn "${s%/}" ~/.codex/skills/"$(basename "$s")"
 done
+
+# Antigravity rules. Leave differing local rules and unrelated files in place.
+mkdir -p "$HOME/.gemini/config/rules"
+for rule in "$root"/gemini/rules/*.md; do
+  link="$HOME/.gemini/config/rules/$(basename "$rule")"
+  if { [ -e "$link" ] || [ -L "$link" ]; } && ! cmp -s "$rule" "$link"; then
+    printf 'Keeping local rule %s\n' "$link" >&2
+    continue
+  fi
+  ln -sfn "$rule" "$link"
+done
