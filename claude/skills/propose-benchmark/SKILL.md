@@ -119,12 +119,9 @@ Examples from FMO:
 Give the user each choice and its reason, enough to decide, in a form that fits
 the case.
 
-## With other skills
+## During an autoresearch run
 
-- `monitor-autoresearch`: put the reasons, and what the score cannot show, into
-  the run's charter. When the monitor sees a benchmark stop working, it loads
-  this skill again.
-- If the research agents are Astra, read `prompt-gpt-astra` before you make these
-  choices.
-- `prompt-gpt-astra`: when a prompt for Astra describes the benchmark, use that
-  skill for the wording: plain facts and reasons, no warnings.
+For `autoresearch-monitor` or `autoresearch-pi`, record the agreed rationale
+and what the score cannot establish in `.autoresearch/charter.md`. Revisit the
+benchmark when evidence shows it no longer serves the user's goal. Keep
+illustrative methods separate from requirements when briefing researchers.

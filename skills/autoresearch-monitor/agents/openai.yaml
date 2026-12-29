@@ -1,0 +1,4 @@
+interface:
+  display_name: "Autoresearch Monitor"
+  short_description: "Oversee research while preserving the researcher’s autonomy"
+  default_prompt: "Use $autoresearch-monitor to watch this run, keep it aligned with our requirements, and help the researcher investigate unexpected results."

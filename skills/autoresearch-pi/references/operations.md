@@ -1,0 +1,1 @@
+../../autoresearch-monitor/references/operations.md

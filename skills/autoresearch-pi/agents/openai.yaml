@@ -1,0 +1,4 @@
+interface:
+  display_name: "Autoresearch PI"
+  short_description: "Lead research and drive the next decisive experiment"
+  default_prompt: "Use $autoresearch-pi to lead this research within the agreed scope, work directly with the researcher, and drive the project toward our goal."
