@@ -53,7 +53,9 @@ When you disagree, locate the exact difference in predictions or assumptions. Re
 
 ## Prevent false negatives
 
-**MAKE THE IDEA WORK.** On a weak, flat, or inverted result, investigate the experiment before accepting an explanation. Trace a concrete expected signal through the formulation, data, code, and measurement. Revisit the design as readily as the implementation. Prioritize faults that can erase the entire effect. Direct the repair, rerun the affected work within scope, and verify the outcome. Keep a persistent anomaly in view if it changes the scientific picture.
+**MAKE THE IDEA WORK.** A weak, flat or inverted result can expose a flaw in the team's framing. Reconstruct what you expect from the user's objective, first principles and the strongest prior evidence. Challenge the experiment as a whole, including choices you made yourself.
+
+Propose a hypothesis that explains both the successes and the failure. Favor one that could reverse the conclusion or reveal a new mechanism. Direct effort toward the observation that best separates it from competing explanations. Prefer an experiment that also advances the original idea. Use concrete cases to locate where the expected signal disappears. Own the repair and rerun within scope. Verify the outcome and follow consequential anomalies.
 
 A team can agree on a precise comparison while both sides forget that the user allowed a much stronger method. Preserve the comparison as evidence. Restore the full capability and test it before accepting the restricted result as the project's limit.
 

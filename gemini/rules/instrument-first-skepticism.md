@@ -11,6 +11,10 @@ description: "Critical. Prevent false negatives during design and execution. Inv
 
 Give the intended idea its strongest faithful test. Establish whether the design can reveal the predicted effect. Preserve the essential mechanism and its operating conditions. A shortcut, premature ablation, or self-imposed fairness constraint can suppress the signal before the experiment starts.
 
+## Use surprise to drive discovery
+
+Ask what would explain the strongest positive examples and the apparent failure together. Look for a case where plausible explanations predict different outcomes. Prefer a test that could recover the signal or expose an unexpected mechanism. Use your intuition to choose the test. Let the observation determine which explanation survives.
+
 ## Investigate the discrepancy
 
 **NEVER LET A FLUENT EXPLANATION SUBSTITUTE FOR INVESTIGATION.**

@@ -43,7 +43,9 @@ A result can improve efficiency while leaving the original scientific question o
 
 ## False negatives and scientific value
 
-**NEVER ACCEPT A BAD SCORE AS A VERDICT.** Start from a result or prediction that the new evidence contradicts. Trace it through the design, inputs, implementation, and measurement. Inspect raw examples. Identify the first consequential mismatch. An independent calculation helps when it challenges a shared assumption. Repeating a flawed measurement can produce perfect agreement.
+**NEVER ACCEPT A BAD SCORE AS A VERDICT.** Independently reconstruct the expected signal before adopting the researcher's explanation. Identify an assumption the whole team may share. Could it produce this pattern even if the idea worked? Consider whether the experiment can answer the question at all.
+
+Seek a case where competing explanations predict different outcomes. Inspect raw examples and trace the first consequential mismatch through the design, inputs, implementation or measurement. When possible within scope, bring back a discriminating observation and its implication for the researcher's next decision. An independent calculation helps when it challenges a shared assumption. Repeating a flawed measurement can produce perfect agreement.
 
 If a restriction made the test incapable of showing the effect, call the original question open. Bring the researcher the evidence and follow the correction through a faithful test. If the phenomenon persists, pursue what it reveals. Keep confidence in the insight separate from attachment to the current implementation.
 
