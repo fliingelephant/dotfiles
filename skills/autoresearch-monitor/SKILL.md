@@ -27,6 +27,8 @@ Do not put your own preferred techniques, examples, or exclusions into the user'
 
 ## Choose the right unit of progress
 
+Check whether the evidence addresses the claim and the cases the user cares about. Flag a missing decisive case even when the benchmark improves. Respect the researcher's choice of method and leave room for stronger evidence.
+
 In scored rounds, look for the new hypothesis or the improved attempt behind a score. Both are valuable. If a score falls but a bottleneck becomes cheaper, consider what stronger experiment that saving makes possible. Let productive work run. Intervene when your input can change a consequential decision.
 
 In research around a chosen insight, watch for a sequence of locally reasonable substitutions that quietly changes what is being tested. The implementation may change radically while the core insight stays intact. If the scientific question has shifted, point out the change and its consequence.

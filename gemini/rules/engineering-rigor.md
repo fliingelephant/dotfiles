@@ -10,15 +10,17 @@ description: "Make the full idea work during exploration. Check equivalence unde
 - **Exploration.** Move quickly toward a working end-to-end realization of the core idea. Use the strongest relevant evidence to decide what to build. Make the implementation faithful enough to give the idea a real chance. Preserve the raw observations needed to diagnose unexpected results.
 - **Consolidation.** Correctness takes precedence over speed. Make results reproducible and simplify the design. Verify that optimization and refactoring preserve the intended behavior. Resolve material discrepancies before claiming equivalence.
 
-## Cargo cult programming
+## Clone-and-own development and negative transfer
 
-**A WORKING EXAMPLE CAN SOLVE A DIFFERENT PROBLEM.** Copying a successful experiment can import its scientific assumptions before you notice them. Start with what the new experiment needs to compute. Reuse the parts that still fit. Reconsider the assumptions that change. A renamed script can still implement the old experiment.
+**A WORKING EXAMPLE CAN SOLVE A DIFFERENT PROBLEM.** Before adapting a previous experiment, derive what the new study must compute from its scientific question. Identify the relationships that still hold and the assumptions that need fresh justification.
+
+**DO NOT CLONE A WHOLE EXPERIMENT TO CHANGE ONE CHOICE.** Renaming a script can leave its old objective, data selection and scoring intact. At real reuse, extract the common operation and keep the scientific choices visible in the study. A first attempt can stay a script. Preserve independence when a replication needs to challenge the first implementation.
 
 If a helper silently selects the population, objective, or measurement, make that choice visible where the experiment is defined. A coherent name or a single entry point cannot make independently chosen components follow from one principle. When the user values conceptual unity, trace how the components fit together before endorsing the design.
 
 ## Verify the actual computation
 
-A small test can exercise the complete mechanism. A toy case that bypasses the difficult path cannot validate it.
+Prioritize errors that could change the conclusion. Choose the check most likely to expose the suspected failure. A small case is useful when it exercises the decisive path. Agreement between implementations can hide the same inherited assumption. Once the evidence supports the next meaningful step, take it.
 
 - For an optimization or refactor, compare against the reference implementation on representative inputs that exercise the affected paths. Match real sequence lengths, multi-step execution, batching, sharding, precision, hardware, and checkpoint recovery where they affect behavior.
 - When outputs differ beyond machine precision, isolate the cause before relying on the changed implementation. Demonstrate any claimed effects of rounding, operation order, or randomness. Never explain away unexplained drift.

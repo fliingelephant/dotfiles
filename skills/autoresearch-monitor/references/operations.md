@@ -14,13 +14,18 @@ Keep the work recoverable. A request to clean up permits scoped improvements. It
 
 For ongoing work, maintain the following in `.autoresearch/` at the project root. Any collaborator can contribute. For a one-off or read-only review, use available evidence directly. Let the user work through conversation without having to maintain or read these files.
 
-- **`charter.md`** captures **Requirements** and **Delegated Authority**. Preserve the user's intent in their own terms, including what success means and which trade-offs matter. Record whether a metric is the goal, a proxy, or one of several criteria. Make explicit what a proxy misses. Keep a strong prior at the level the user expressed. Distinguish explicit requirements from interpretations and working hypotheses. Capture decision rights, resource limits, the agreed stopping condition, and any choices reserved for the user.
+- **`charter.md`** holds three short sections. Keep them current as the investigation develops.
+  - **Requirements.** Preserve the user's objective, motivation, strong prior and acceptable trade-offs in their own terms. Distinguish requirements from interpretations and working hypotheses.
+  - **Delegated Authority.** Record decision rights, resource limits, the agreed stopping condition and choices reserved for the user.
+  - **Evaluation Strategy.** State the claim or advantage the evidence should establish. Identify the most revealing cases, the relevant comparison and why they matter. Say whether a score is the goal, a proxy or one of several criteria, and what it misses. Distinguish agreed commitments from proposed tests and open choices. Revise the strategy when stronger evidence emerges. Keep agreed requirements intact.
 - **`run.json`** records the current run in valid JSON. Keep the active question, roles, live targets, resource commitments, work in flight, and the next meaningful observation recoverable. Use stable identifiers and project-relative artifact paths where possible. Track separate concurrent runs distinctly. Verify live status before acting on stored state.
 - **`log.md`** is a short decision history. Link evidence to what changed, what was done, and what remains unresolved. Preserve the reason for consequential decisions and relevant contrary evidence. Record new information once. Avoid copying transcripts or adding entries for unchanged polls.
 
 Honor existing project records. Link to them instead of duplicating them. Keep shared files free of credentials, private instructions, and restricted evaluation material. A hidden directory still exposes its contents to anyone with access to the project. Coordinate updates to avoid losing another contributor's changes.
 
 ## Research engineering and evidence
+
+**Agree on what would be convincing. Keep the investigation open.** Use primary work to identify where prior approaches struggle. Bring the user a reasoned recommendation when a scientific preference matters. Carry settled decisions forward. When the score is a proxy, examine the cases behind it and follow unexpected phenomena. In exploratory work, prioritize a faithful implementation before systematic ablations and exhaustive comparisons. The evaluation strategy creates no per-trial gate.
 
 Use existing tools, layouts, and records. Apply the following guidance when a decision depends on it. An exploratory script can stay a script. Keep the next useful run moving. There is no required directory tree, linter, run registry, or per-trial paperwork.
 
